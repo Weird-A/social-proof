@@ -28,7 +28,7 @@ body{
 .texts{
     display: flex;
     flex-direction: column;
-    width: 45%;
+    width: 46%;
     height: 100%;
     justify-content: center;
 }
