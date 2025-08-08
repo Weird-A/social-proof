@@ -1,0 +1,173 @@
+body{
+    font-family: 'League Spartan';
+    font-weight: lighter;
+}
+.container{
+    margin: auto;
+    padding: 20px;
+    width: 750px;
+    height: 475px;
+    box-shadow: 5px 5px 20px ;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    /* gap: 20px; */
+    justify-content: space-around;
+    /* background-color: hsl(0, 0%, 100%); */
+    background: url(/images/bg-pattern-top-desktop.svg);
+}
+.main-text{
+    /* border: 1px solid blue; */
+    display: flex;
+    /* flex-direction: column; */
+    /* gap: 10px; */
+    justify-content: space-between;
+    width: 100%;
+    height: 50%;
+}
+.texts{
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: 100%;
+    justify-content: center;
+}
+.texts h1{
+    width: 250px;
+    color: hsl(300, 43%, 22%);
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+.texts p{
+    width: 325px;
+    font-size: 14px;
+    font-weight: 400;
+    color: hsl(303, 10%, 53%);
+    text-align: start;
+    line-height: 20px;
+    padding: 0;
+    margin-top: 20px;
+}
+.ratings{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 10px;
+    gap: 0px;
+    /* width: 50%; */
+    /* height: 100%; */
+    /* margin-right: 0; */
+}
+span{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 10px;
+    font-weight: 600;
+    color: hsl(300, 43%, 22%);
+    /* border: 1px solid green; */
+    width: 200px;
+    height: 32.5px;
+    padding: 0px 10px;
+    margin: 5px 0px;
+    background-color: hsla(303, 20%, 80%, 0.317);
+    border-radius: 5px;
+}
+span img{
+    height: 10px;
+    width: 10px;
+}
+.first-span{
+    position: relative;
+    right: 75px;
+}
+.second-span{
+    position: relative;
+    right: 42.5px;
+}
+.third-span{
+    position: relative;
+    right: 20px;
+    /* padding-right: 0px; */
+}
+.reviews{
+    /* border: 1px solid goldenrod; */
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    /* height: 50%; */
+}
+.comments{
+    /* border: 1px solid ; */
+    border-radius: 5px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    height: 137.5px;
+    background-color: hsl(300, 43%, 22%);
+    /* width: 300px; */
+}
+.comments h5{
+    margin: 10px 0px;
+    margin-bottom: 2px;
+    font-size: 14px;
+    color: hsl(0, 0%, 100%);
+}
+.comments h6{
+    margin: 6px 0px;
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: .375px;
+    color: hsl(333, 80%, 67%);
+}
+.comments p{
+    font-size: 11.8px;
+    font-weight: 400;
+    line-height: 17.5px;
+    margin-bottom: 0;
+    color: hsl(0, 0%, 100%);
+    /* width: 100%; */
+    /* text-align: left; */
+    /* display: flex; */
+}
+.reviews #colton{
+    bottom: 40px;
+    position: relative;
+}
+.reviews #irene{
+    bottom: 22.5px;
+    position: relative;
+}
+.reviews #anne{
+    bottom: 5px;
+    position: relative;
+}
+.colton-img{
+    display: flex;
+    width: 137.5px;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+}
+img{
+    width: 32.5px;
+    height: 32.5px;
+    border-radius: 16.25px;
+}
+.irene-img{
+    display: flex;
+    width: 137.5px;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+}
+.anne-img{
+    display: flex;
+    width: 137.5px;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 15px;
+}
